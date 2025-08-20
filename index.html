@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <title>HKM Mini Mining App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- فونت مناسب بازی باستانی (مثلاً Vazirmatn یا یک فونت کلاسیک‌تر) -->
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app" class="container">
+    <!-- انتخاب نام و آواتار -->
+    <section id="profile-section" class="profile">
+      <h2>پروفایل بازیکن</h2>
+      <input type="text" id="username-input" placeholder="نام بازیکن ...">
+      <div class="avatar-select">
+        <span class="avatar" data-avatar="🛡️">🛡️</span>
+        <span class="avatar" data-avatar="⚔️">⚔️</span>
+        <span class="avatar" data-avatar="🏹">🏹</span>
+      </div>
+      <button id="save-profile-btn" class="btn gold-btn">ذخیره پروفایل</button>
+    </section>
+
+    <!-- نمایش موجودی و سطح -->
+    <section id="user-info-section">
+      <h3>اطلاعات بازیکن</h3>
+      <div>نام: <span id="user-name"></span></div>
+      <div>آواتار: <span id="user-avatar"></span></div>
+      <div>موجودی HKM: <span id="user-balance"></span></div>
+      <div>سطح: <span id="user-level"></span></div>
+    </section>
+
+    <!-- دکمه ماین و جایزه روزانه -->
+    <section id="actions-section">
+      <button id="mine-btn" class="btn gold-btn">⛏️ ماین HKM</button>
+      <button id="daily-btn" class="btn gold-btn">🎁 جایزه روزانه</button>
+      <div id="cooldown-info"></div>
+    </section>
+
+    <!-- تاریخچه فعالیت -->
+    <section id="history-section">
+      <h3>تاریخچه فعالیت</h3>
+      <ul id="activity-history"></ul>
+    </section>
+
+    <!-- رتبه‌بندی لوکال -->
+    <section id="leaderboard-section">
+      <h3>رتبه‌بندی بازیکنان</h3>
+      <ol id="leaderboard-list"></ol>
+    </section>
+
+    <!-- تم شب و روز -->
+    <section id="theme-section">
+      <button id="theme-toggle-btn" class="btn">🌓 تغییر تم</button>
+    </section>
+  </div>
+
+  <!-- اسکریپت‌ها -->
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
